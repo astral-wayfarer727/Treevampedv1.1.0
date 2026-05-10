@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "treevamped",
+	"version": "1.1.0",
+	"name": "Treevamped",
+	"description": "Revamping Minecraft's Overworld Trees, to allow the player more space to build, access to more resources, and generally make the world feel a bit bigger",
+	"authors": [
+		"Astral Wayfarer"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/astral-wayfarer727/Treevamped"
+	},
+	"license": "MIT",
+	"icon": "assets/treevamped/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"astro.treevamped.Treevamped"
+		],
+		"fabric-datagen": [
+			"astro.treevamped.TreevampedDataGenerator"
+		]
+	},
+	"mixins": [
+		"treevamped.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

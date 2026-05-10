@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "treevamped:ancient_jungle_tree",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 130141226,
+    "spacing": 80,
+    "separation": 20,
+    "type": "minecraft:random_spread"
+  }
+}

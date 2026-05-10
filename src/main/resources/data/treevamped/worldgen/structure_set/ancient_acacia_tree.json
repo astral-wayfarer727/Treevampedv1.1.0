@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "treevamped:ancient_acacia_tree",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 516797234,
+    "spacing": 80,
+    "separation": 20,
+    "type": "minecraft:random_spread"
+  }
+}

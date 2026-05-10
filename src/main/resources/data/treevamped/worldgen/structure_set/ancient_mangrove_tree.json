@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "treevamped:ancient_mangrove_tree",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 601451827,
+    "spacing": 80,
+    "separation": 20,
+    "type": "minecraft:random_spread"
+  }
+}

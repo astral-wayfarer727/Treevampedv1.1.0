@@ -24,6 +24,10 @@
         "feature": "treevamped:mega_oak_checked"
       },
       {
+        "chance": 0.2,
+        "feature": "treevamped:oak_bush"
+      },
+      {
         "chance": 0.0125,
         "feature": "minecraft:fallen_oak_tree"
       }

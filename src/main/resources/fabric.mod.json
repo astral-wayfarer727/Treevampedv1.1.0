@@ -1,14 +1,14 @@
 {
 	"schemaVersion": 1,
 	"id": "treevamped",
-	"version": "1.1.0",
+	"version": "1.1.1",
 	"name": "Treevamped",
 	"description": "Revamping Minecraft's Overworld Trees, to allow the player more space to build, access to more resources, and generally make the world feel a bit bigger",
 	"authors": [
 		"Astral Wayfarer"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
+		"homepage": "https://modrinth.com/mod/treevamped",
 		"sources": "https://github.com/astral-wayfarer727/Treevamped"
 	},
 	"license": "MIT",

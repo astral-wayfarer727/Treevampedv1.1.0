@@ -26,8 +26,8 @@
         "feature": "minecraft:oak_leaf_litter"
       },
       {
-        "chance": 0.0125,
-        "feature": "minecraft:fallen_oak_tree"
+        "chance": 0.1,
+        "feature": "treevamped:dark_oak_bush"
       }
     ]
   }

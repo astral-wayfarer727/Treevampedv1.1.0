@@ -5,7 +5,11 @@
     "features": [
       {
         "chance": 0.2,
-        "feature": "minecraft:super_birch_bees_0002"
+        "feature": "minecraft:birch_bees_0002"
+      },
+      {
+        "chance": 0.2,
+        "feature": "treevamped:azalea_bush"
       },
       {
         "chance": 0.3,

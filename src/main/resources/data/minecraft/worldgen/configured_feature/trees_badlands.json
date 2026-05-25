@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": "treevamped:weak_oak_checked",
+    "features": [
+      {
+        "chance": 0.0125,
+        "feature": "minecraft:fallen_oak_tree"
+      },
+      {
+        "chance": 0.2,
+        "feature": "treevamped:dead_oak_checked"
+      }
+    ]
+  }
+}

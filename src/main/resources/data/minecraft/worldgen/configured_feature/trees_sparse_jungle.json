@@ -5,10 +5,10 @@
     "features": [
       {
         "chance": 0.1,
-        "feature": "minecraft:fancy_oak_checked"
+        "feature": "treevamped:fancy_jungle_tree_checked"
       },
       {
-        "chance": 0.05,
+        "chance": 0.025,
         "feature": "minecraft:mega_jungle_tree_checked"
       },
       {

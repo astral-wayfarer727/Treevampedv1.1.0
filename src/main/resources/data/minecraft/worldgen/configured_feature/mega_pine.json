@@ -26,10 +26,10 @@
       "crown_height": {
         "type": "minecraft:uniform",
         "max_inclusive": 10,
-        "min_inclusive": 5
+        "min_inclusive": 7
       },
       "offset": 0,
-      "radius": 0
+      "radius": 1
     },
     "foliage_provider": {
       "type": "minecraft:simple_state_provider",

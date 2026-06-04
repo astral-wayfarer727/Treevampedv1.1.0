@@ -28,7 +28,7 @@
         "max_inclusive": 10,
         "min_inclusive": 7
       },
-      "offset": 0,
+      "offset": 2,
       "radius": 1
     },
     "foliage_provider": {
@@ -46,15 +46,15 @@
     "ignore_vines": false,
     "minimum_size": {
       "type": "minecraft:two_layers_feature_size",
-      "limit": 1,
-      "lower_size": 1,
-      "upper_size": 2
+      "limit": 3,
+      "lower_size": 2,
+      "upper_size": 3
     },
     "trunk_placer": {
       "type": "minecraft:giant_trunk_placer",
-      "base_height": 18,
+      "base_height": 26,
       "height_rand_a": 6,
-      "height_rand_b": 12
+      "height_rand_b": 6
     },
     "trunk_provider": {
       "type": "minecraft:simple_state_provider",

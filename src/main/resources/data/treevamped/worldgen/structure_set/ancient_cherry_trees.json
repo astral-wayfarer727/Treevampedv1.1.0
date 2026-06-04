@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "treevamped:ancient_cherry_tree",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 219136459,
+    "spacing": 40,
+    "separation": 4,
+    "type": "minecraft:random_spread"
+  }
+}

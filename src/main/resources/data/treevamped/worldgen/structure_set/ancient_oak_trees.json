@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "treevamped:ancient_oak_tree",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 560450551,
+    "spacing": 40,
+    "separation": 4,
+    "type": "minecraft:random_spread"
+  }
+}

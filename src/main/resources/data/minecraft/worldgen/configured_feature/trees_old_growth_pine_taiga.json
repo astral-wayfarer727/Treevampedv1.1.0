@@ -4,15 +4,19 @@
     "default": "minecraft:pine_checked",
     "features": [
       {
-        "chance": 0.025641026,
+        "chance": 0.025,
         "feature": "minecraft:mega_spruce_checked"
       },
       {
-        "chance": 0.30769232,
+        "chance": 0.35,
         "feature": "minecraft:mega_pine_checked"
       },
       {
-        "chance": 0.2,
+        "chance": 0.25,
+        "feature": "treevamped:super_birch_tree"
+      },
+      {
+        "chance": 0.1,
         "feature": "minecraft:spruce_checked"
       },
       {

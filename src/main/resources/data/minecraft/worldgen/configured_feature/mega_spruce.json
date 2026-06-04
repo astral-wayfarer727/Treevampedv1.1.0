@@ -25,11 +25,11 @@
       "type": "minecraft:mega_pine_foliage_placer",
       "crown_height": {
         "type": "minecraft:uniform",
-        "max_inclusive": 20,
-        "min_inclusive": 15
+        "max_inclusive": 22,
+        "min_inclusive": 18
       },
-      "offset": 0,
-      "radius": 0
+      "offset": 3,
+      "radius": 2
     },
     "foliage_provider": {
       "type": "minecraft:simple_state_provider",
@@ -46,14 +46,14 @@
     "ignore_vines": false,
     "minimum_size": {
       "type": "minecraft:two_layers_feature_size",
-      "limit": 1,
-      "lower_size": 1,
-      "upper_size": 2
+      "limit": 3,
+      "lower_size": 2,
+      "upper_size": 3
     },
     "trunk_placer": {
       "type": "minecraft:giant_trunk_placer",
-      "base_height": 22,
-      "height_rand_a": 2,
+      "base_height": 24,
+      "height_rand_a": 4,
       "height_rand_b": 4
     },
     "trunk_provider": {

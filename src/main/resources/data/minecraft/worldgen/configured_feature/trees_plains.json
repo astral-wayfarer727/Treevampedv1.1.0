@@ -14,8 +14,16 @@
         }
       },
       {
+        "chance": 0.25,
+        "feature": "minecraft:birch_bees_0002_leaf_litter"
+      },
+      {
         "chance": 0.0125,
         "feature": "minecraft:fallen_oak_tree"
+      },
+      {
+        "chance": 0.0075,
+        "feature": "minecraft:fallen_birch_tree"
       }
     ]
   }

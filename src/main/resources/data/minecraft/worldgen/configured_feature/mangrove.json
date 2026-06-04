@@ -32,6 +32,10 @@
         "exclusion_radius_y": 0,
         "probability": 0.02,
         "required_empty_blocks": 2
+      },
+      {
+        "type": "minecraft:leave_vine",
+        "probability": 0.05
       }
     ],
     "dirt_provider": {
@@ -60,9 +64,9 @@
     "ignore_vines": true,
     "minimum_size": {
       "type": "minecraft:two_layers_feature_size",
-      "limit": 2,
-      "lower_size": 0,
-      "upper_size": 2
+      "limit": 4,
+      "lower_size": 2,
+      "upper_size": 4
     },
     "root_placer": {
       "type": "minecraft:mangrove_root_placer",
@@ -106,7 +110,7 @@
       "trunk_offset_y": {
         "type": "minecraft:uniform",
         "max_inclusive": 3,
-        "min_inclusive": 1
+        "min_inclusive": 2
       }
     },
     "trunk_placer": {

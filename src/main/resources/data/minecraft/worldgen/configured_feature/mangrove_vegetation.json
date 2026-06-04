@@ -4,8 +4,12 @@
     "default": "minecraft:mangrove_checked",
     "features": [
       {
-        "chance": 0.3,
+        "chance": 0.5,
         "feature": "minecraft:tall_mangrove_checked"
+      },
+      {
+        "chance": 0.1,
+        "feature": "treevamped:swamp_oak_checked"
       }
     ]
   }

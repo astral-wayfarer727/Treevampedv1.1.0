@@ -33,7 +33,6 @@
       "lower_size": 1,
       "upper_size": 2
     },
-
     "trunk_placer": {
       "type": "minecraft:mega_jungle_trunk_placer",
       "base_height": 14,

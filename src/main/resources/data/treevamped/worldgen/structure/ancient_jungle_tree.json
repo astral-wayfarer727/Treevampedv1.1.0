@@ -1,6 +1,6 @@
 {
   "type": "minecraft:jigsaw",
-  "start_pool": "treevamped:ancient_jungle_tree",
+  "start_pool": "treevamped:ancient_jungle_tree_variants/ancient_jungle_tree_trunks/ancient_jungle_trunks",
   "size": 1,
   "max_distance_from_center": 80,
   "biomes": [

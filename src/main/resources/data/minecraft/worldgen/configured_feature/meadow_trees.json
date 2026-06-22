@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": "minecraft:birch_bees_0002_leaf_litter",
+    "features": [
+      {
+        "chance": 0.4,
+        "feature": "minecraft:oak_bees_0002_leaf_litter"
+      },
+      {
+        "chance": 0.2,
+        "feature": "minecraft:cherry_bees_005"
+      },
+      {
+        "chance": 0.2,
+        "feature": "treevamped:small_cherry_tree_checked"
+      },
+      {
+        "chance": 0.1,
+        "feature": "minecraft:fancy_oak_bees"
+      },
+      {
+        "chance": 0.1,
+        "feature": "minecraft:super_birch_bees"
+      }
+    ]
+  }
+}

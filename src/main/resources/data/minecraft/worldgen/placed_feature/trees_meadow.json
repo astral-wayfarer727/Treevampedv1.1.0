@@ -2,8 +2,24 @@
   "feature": "minecraft:meadow_trees",
   "placement": [
     {
-      "type": "minecraft:rarity_filter",
-      "chance": 33
+      "type": "minecraft:count",
+      "count": {
+        "type": "minecraft:weighted_list",
+        "distribution": [
+          {
+            "data": 0,
+            "weight": 16
+          },
+          {
+            "data": 8,
+            "weight": 1
+          },
+          {
+            "data": 4,
+            "weight": 3
+          }
+        ]
+      }
     },
     {
       "type": "minecraft:in_square"

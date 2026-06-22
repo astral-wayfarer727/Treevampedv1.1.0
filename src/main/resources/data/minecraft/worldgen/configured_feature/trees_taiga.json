@@ -16,6 +16,14 @@
         "feature": "minecraft:fallen_spruce_tree"
       },
       {
+        "chance": 0.05,
+        "feature": "treevamped:small_spruce_checked"
+      },
+      {
+        "chance": 0.02,
+        "feature": "treevamped:small_pine_checked"
+      },
+      {
         "chance": 0.001,
         "feature": "minecraft:mega_spruce_checked"
       },

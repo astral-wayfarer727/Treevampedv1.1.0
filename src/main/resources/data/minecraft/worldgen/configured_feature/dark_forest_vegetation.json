@@ -4,20 +4,6 @@
     "default": "minecraft:dark_oak_leaf_litter",
     "features": [
       {
-        "chance": 0.025,
-        "feature": {
-          "feature": "minecraft:huge_brown_mushroom",
-          "placement": []
-        }
-      },
-      {
-        "chance": 0.025,
-        "feature": {
-          "feature": "minecraft:huge_red_mushroom",
-          "placement": []
-        }
-      },
-      {
         "chance": 0.3,
         "feature": "treevamped:small_dark_oak_checked"
       },
@@ -26,7 +12,7 @@
         "feature": "minecraft:oak_leaf_litter"
       },
       {
-        "chance": 0.1,
+        "chance": 0.2,
         "feature": "treevamped:dark_oak_bush"
       }
     ]

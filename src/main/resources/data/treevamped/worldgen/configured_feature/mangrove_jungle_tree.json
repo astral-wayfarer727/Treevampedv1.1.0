@@ -3,15 +3,37 @@
   "config": {
     "decorators": [
       {
-        "type": "minecraft:place_on_ground",
-        "tries": 128,
-        "radius": 10,
-        "block_state_provider": {
+        "type": "minecraft:cocoa",
+        "probability": 0.2
+      },
+      {
+        "type": "minecraft:trunk_vine",
+        "probability": 0.1
+      },
+      {
+        "type": "minecraft:leave_vine",
+        "probability": 0.1
+      },
+      {
+        "type": "minecraft:attached_to_leaves",
+        "block_provider": {
           "type": "minecraft:simple_state_provider",
           "state": {
-             "Name": "minecraft:bush"
+            "Name": "minecraft:jungle_leaves",
+            "Properties": {
+              "distance": "7",
+              "persistent": "false",
+              "waterlogged": "false"
+            }
           }
-        }
+        },
+        "directions": [
+          "up"
+        ],
+        "exclusion_radius_xz": 0,
+        "exclusion_radius_y": 0,
+        "probability": 1.0,
+        "required_empty_blocks": 1
       }
     ],
     "dirt_provider": {
@@ -21,19 +43,14 @@
       }
     },
     "foliage_placer": {
-      "type": "minecraft:cherry_foliage_placer",
-      "corner_hole_chance": 0.25,
-      "hanging_leaves_chance": 0.1,
-      "hanging_leaves_extension_chance": 0.0,
-      "height": 6,
+      "type": "minecraft:acacia_foliage_placer",
       "offset": 0,
-      "radius": 4,
-      "wide_bottom_layer_hole_chance": 0.25
+      "radius": 3
     },
     "foliage_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "minecraft:oak_leaves",
+        "Name": "minecraft:jungle_leaves",
         "Properties": {
           "distance": "7",
           "persistent": "false",
@@ -46,8 +63,7 @@
     "minimum_size": {
       "type": "minecraft:two_layers_feature_size",
       "limit": 3,
-      "lower_size": 1,
-      "min_clipped_height": 6,
+      "lower_size": 2,
       "upper_size": 3
     },
     "root_placer": {
@@ -63,12 +79,13 @@
       },
       "mangrove_root_placement": {
         "can_grow_through": "#minecraft:mangrove_roots_can_grow_through",
-        "max_root_length": 3,
-        "max_root_width": 1,
+        "max_root_length": 10,
+        "max_root_width": 6,
         "muddy_roots_in": [
+          "minecraft:mud",
+          "minecraft:muddy_mangrove_roots",
           "minecraft:dirt",
-          "minecraft:grass_block",
-          "minecraft:rooted_dirt"
+          "minecraft:grass_block"
         ],
         "muddy_roots_provider": {
           "type": "minecraft:simple_state_provider",
@@ -84,7 +101,7 @@
       "root_provider": {
         "type": "minecraft:simple_state_provider",
         "state": {
-          "Name": "minecraft:oak_wood",
+          "Name": "minecraft:jungle_wood",
           "Properties": {
             "waterlogged": "false"
           }
@@ -92,20 +109,35 @@
       },
       "trunk_offset_y": {
         "type": "minecraft:uniform",
-        "max_inclusive": 0,
-        "min_inclusive": 0
+        "max_inclusive": 3,
+        "min_inclusive": 2
       }
     },
     "trunk_placer": {
-      "type": "minecraft:fancy_trunk_placer",
-      "base_height": 16,
-      "height_rand_a": 4,
-      "height_rand_b": 2
+      "type": "minecraft:cherry_trunk_placer",
+      "base_height": 12,
+      "branch_count": 2,
+      "branch_end_offset_from_top": {
+        "type": "minecraft:uniform",
+        "max_inclusive": 6,
+        "min_inclusive": 0
+      },
+      "branch_horizontal_length": {
+        "type": "minecraft:uniform",
+        "max_inclusive": 3,
+        "min_inclusive": 2
+      },
+      "branch_start_offset_from_top": {
+        "max_inclusive": 0,
+        "min_inclusive": -5
+      },
+      "height_rand_a": 2,
+      "height_rand_b": 1
     },
     "trunk_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "minecraft:oak_log",
+        "Name": "minecraft:jungle_log",
         "Properties": {
           "axis": "y"
         }

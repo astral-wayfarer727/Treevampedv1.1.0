@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": "minecraft:cherry_checked",
+    "features": [
+      {
+        "chance": 0.5,
+        "feature": "treevamped:cherry_oak_checked"
+      },
+      {
+        "chance": 0.3,
+        "feature": "treevamped:cherry_forked_oak_checked"
+      },
+      {
+        "chance": 0.3,
+        "feature": "treevamped:cherry_forked_checked"
+      },
+      {
+        "chance": 0.25,
+        "feature": "minecraft:cherry_bees_005"
+      }
+    ]
+  }
+}

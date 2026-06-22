@@ -1,29 +1,19 @@
 {
   "type": "minecraft:random_selector",
   "config": {
-    "default": {
-      "feature": "minecraft:oak_bees_005",
-      "placement": []
-    },
+    "default": "treevamped:small_oak_checked",
     "features": [
       {
-        "chance": 0.33333334,
-        "feature": {
-          "feature": "minecraft:fancy_oak_bees_005",
-          "placement": []
-        }
+        "chance": 0.166,
+        "feature": "minecraft:oak_bees_002"
       },
       {
         "chance": 0.25,
+        "feature": "treevamped:small_birch_checked"
+      },
+      {
+        "chance": 0.1,
         "feature": "minecraft:birch_bees_0002_leaf_litter"
-      },
-      {
-        "chance": 0.0125,
-        "feature": "minecraft:fallen_oak_tree"
-      },
-      {
-        "chance": 0.0075,
-        "feature": "minecraft:fallen_birch_tree"
       }
     ]
   }

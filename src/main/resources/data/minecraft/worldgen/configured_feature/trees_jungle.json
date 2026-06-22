@@ -16,6 +16,10 @@
         "feature": "minecraft:mega_jungle_tree_checked"
       },
       {
+        "chance": 0.2,
+        "feature": "treevamped:swamp_oak_checked"
+      },
+      {
         "chance": 0.0125,
         "feature": "minecraft:fallen_jungle_tree"
       }

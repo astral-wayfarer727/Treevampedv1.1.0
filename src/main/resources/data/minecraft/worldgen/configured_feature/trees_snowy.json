@@ -1,27 +1,31 @@
 {
   "type": "minecraft:random_selector",
   "config": {
-    "default": "minecraft:spruce_checked",
+    "default": "treevamped:small_spruce_checked",
     "features": [
       {
         "chance": 0.25,
-        "feature": "minecraft:fancy_oak_checked"
+        "feature": "treevamped:small_pine_checked"
       },
       {
         "chance": 0.15,
-        "feature": "minecraft:birch_checked"
+        "feature": "minecraft:oak_checked"
       },
       {
-        "chance": 0.0125,
-        "feature": "minecraft:fallen_spruce_tree"
+        "chance": 0.15,
+        "feature": "treevamped:small_birch_checked"
       },
       {
-        "chance": 0.0035,
-        "feature": "minecraft:mega_spruce_checked"
+        "chance": 0.15,
+        "feature": "minecraft:spruce_checked"
       },
       {
-        "chance": 0.0035,
-        "feature": "minecraft:mega_pine_checked"
+        "chance": 0.05,
+        "feature": "treevamped:fir_spruce_checked"
+      },
+      {
+        "chance": 0.15,
+        "feature": "minecraft:pine_checked"
       }
     ]
   }

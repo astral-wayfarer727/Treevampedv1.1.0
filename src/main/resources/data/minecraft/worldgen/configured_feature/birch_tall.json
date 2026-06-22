@@ -12,6 +12,14 @@
         "feature": "treevamped:super_birch_tree"
       },
       {
+        "chance": 0.2,
+        "feature": "treevamped:super_autumn_oak_checked"
+      },
+      {
+        "chance": 0.075,
+        "feature": "minecraft:birch_bees_0002"
+      },
+      {
         "chance": 0.0125,
         "feature": "minecraft:fallen_birch_tree"
       }

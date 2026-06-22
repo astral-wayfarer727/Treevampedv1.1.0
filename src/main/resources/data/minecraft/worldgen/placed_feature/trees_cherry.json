@@ -1,5 +1,5 @@
 {
-  "feature": "minecraft:cherry_bees_005",
+  "feature": "treevamped:cherry_trees",
   "placement": [
     {
       "type": "minecraft:count",
@@ -7,12 +7,16 @@
         "type": "minecraft:weighted_list",
         "distribution": [
           {
-            "data": 7,
-            "weight": 9
+            "data": 0,
+            "weight": 2
           },
           {
-            "data": 11,
-            "weight": 1
+            "data": 18,
+            "weight": 6
+          },
+          {
+            "data": 12,
+            "weight": 16
           }
         ]
       }

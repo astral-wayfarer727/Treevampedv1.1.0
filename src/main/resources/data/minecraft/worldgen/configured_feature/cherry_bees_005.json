@@ -44,17 +44,13 @@
     },
     "trunk_placer": {
       "type": "minecraft:cherry_trunk_placer",
-      "base_height": 8,
+      "base_height": 10,
       "branch_count": {
         "type": "minecraft:weighted_list",
         "distribution": [
           {
-            "data": 1,
-            "weight": 1
-          },
-          {
             "data": 2,
-            "weight": 1
+            "weight": 2
           },
           {
             "data": 3,
@@ -76,7 +72,7 @@
         "max_inclusive": -3,
         "min_inclusive": -4
       },
-      "height_rand_a": 3,
+      "height_rand_a": 2,
       "height_rand_b": 1
     },
     "trunk_provider": {

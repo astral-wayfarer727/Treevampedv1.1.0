@@ -7,12 +7,16 @@
         "type": "minecraft:weighted_list",
         "distribution": [
           {
-            "data": 50,
-            "weight": 9
+            "data": 42,
+            "weight": 2
           },
           {
-            "data": 51,
-            "weight": 1
+            "data": 24,
+            "weight": 16
+          },
+          {
+            "data": 7,
+            "weight": 6
           }
         ]
       }
@@ -22,7 +26,7 @@
     },
     {
       "type": "minecraft:surface_water_depth_filter",
-      "max_water_depth": 0
+      "max_water_depth": 2
     },
     {
       "type": "minecraft:heightmap",

@@ -8,15 +8,19 @@
         "feature": "minecraft:pale_oak_creaking_checked"
       },
       {
-        "chance": 0.7,
-        "feature": "minecraft:pale_oak_checked"
-      },
-      {
-        "chance": 0.2,
-        "feature": "treevamped:small_pale_oak_checked"
+        "chance": 0.1,
+        "feature": "minecraft:dark_oak_leaf_litter"
       },
       {
         "chance": 0.1,
+        "feature": "treevamped:small_dark_oak_checked"
+      },
+      {
+        "chance": 0.3,
+        "feature": "treevamped:small_pale_oak_checked"
+      },
+      {
+        "chance": 0.2,
         "feature": "treevamped:pale_oak_bush"
       }
     ]

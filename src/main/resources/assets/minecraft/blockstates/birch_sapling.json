@@ -1,0 +1,14 @@
+{
+  "variants": {
+    "stage=0": [
+	  { 
+	    "model": "treevamped:block/birch_sprout"
+	  }
+    ],
+	"stage=1": [
+	  { 
+	    "model": "minecraft:block/birch_sapling"
+	  }
+    ]
+  }
+}

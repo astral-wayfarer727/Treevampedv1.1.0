@@ -34,8 +34,8 @@
       "type": "minecraft:mega_pine_foliage_placer",
       "crown_height": {
         "type": "minecraft:uniform",
-        "max_inclusive": 16,
-        "min_inclusive": 15
+        "max_inclusive": 15,
+        "min_inclusive": 14
       },
       "offset": {
         "type": "minecraft:uniform",

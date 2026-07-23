@@ -1,7 +1,7 @@
 {
 	"schemaVersion": 1,
 	"id": "treevamped",
-	"version": "1.2.2",
+	"version": "${version}",
 	"name": "Treevamped",
 	"description": "Revamping Minecraft's Overworld Trees, to allow the player more space to build, access to more resources, and generally make the world feel a bit bigger",
 	"authors": [
@@ -19,7 +19,10 @@
 			"astro.treevamped.Treevamped"
 		],
 		"fabric-datagen": [
-			"astro.treevamped.TreevampedDataGenerator"
+			"astro.treevamped.datagen.TreevampedDataGenerator"
+		],
+		"client": [
+			"astro.treevamped.TreevampedClient"
 		]
 	},
 	"mixins": [

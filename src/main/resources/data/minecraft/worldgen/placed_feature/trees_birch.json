@@ -8,11 +8,15 @@
         "distribution": [
           {
             "data": 1,
-            "weight": 3
+            "weight": 4
           },
           {
-            "data": 8,
+            "data": 10,
             "weight": 16
+          },
+          {
+            "data": 11,
+            "weight": 6
           }
         ]
       }

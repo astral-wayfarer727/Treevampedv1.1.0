@@ -1,0 +1,14 @@
+{
+  "variants": {
+    "stage=0": [
+	  { 
+	    "model": "treevamped:block/pale_oak_sprout"
+	  }
+    ],
+	"stage=1": [
+	  { 
+	    "model": "minecraft:block/pale_oak_sapling"
+	  }
+    ]
+  }
+}

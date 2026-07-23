@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "block.minecraft.oak_sapling": "Oak Tree Seed",
+  "block.minecraft.birch_sapling": "Birch Tree Seed",
+  "block.minecraft.spruce_sapling": "Spruce Tree Seed",
+  "block.minecraft.jungle_sapling": "Jungle Tree Seed",
+  "block.minecraft.acacia_sapling": "Acacia Tree Seed",
+  "block.minecraft.dark_oak_sapling": "Dark Oak Tree Seed",
+  "block.minecraft.pale_oak_sapling": "Pale Oak Tree Seed",
+  "block.minecraft.mangrove_propagule": "Mangrove Tree Seed",
+  "block.minecraft.cherry_sapling": "Cherry Tree Seed"
+}

@@ -1,0 +1,8 @@
+{
+  "comparator_output": 15,
+  "description": {
+    "translate": "item.treevamped.music_disc_canopy.desc"
+  },
+  "length_in_seconds": 260.0,
+  "sound_event": "treevamped:canopy"
+}

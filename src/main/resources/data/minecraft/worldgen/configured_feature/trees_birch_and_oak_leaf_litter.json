@@ -9,7 +9,7 @@
       },
       {
         "chance": 0.2,
-        "feature": "minecraft:birch_bees_0002_leaf_litter"
+        "feature": "treevamped:open_birch_checked"
       },
       {
         "chance": 0.3,
@@ -26,10 +26,6 @@
       {
         "chance": 0.05,
         "feature": "treevamped:small_oak_checked"
-      },
-      {
-        "chance": 0.025,
-        "feature": "treevamped:small_birch_checked"
       },
       {
         "chance": 0.0125,

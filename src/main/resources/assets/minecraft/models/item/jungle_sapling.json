@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "treevamped:item/jungle_tree_seed"
+    }
+}

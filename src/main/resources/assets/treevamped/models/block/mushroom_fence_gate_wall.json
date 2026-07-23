@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_custom_fence_gate_wall",
+  "textures": {
+    "particle": "treevamped:block/mushroom_fence_particle",
+    "texture": "treevamped:block/mushroom_fence_gate"
+  }
+}

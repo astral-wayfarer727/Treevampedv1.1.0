@@ -4,16 +4,16 @@
     "default": "minecraft:cherry_checked",
     "features": [
       {
-        "chance": 0.5,
-        "feature": "treevamped:cherry_oak_checked"
+        "chance": 0.33,
+        "feature": "treevamped:maple_checked"
+      },
+      {
+        "chance": 0.075,
+        "feature": "treevamped:rare_maple_checked"
       },
       {
         "chance": 0.3,
-        "feature": "treevamped:cherry_forked_oak_checked"
-      },
-      {
-        "chance": 0.3,
-        "feature": "treevamped:cherry_forked_checked"
+        "feature": "treevamped:small_cherry_tree_checked"
       },
       {
         "chance": 0.25,

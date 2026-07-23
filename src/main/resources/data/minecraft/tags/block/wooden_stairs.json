@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "treevamped:maple_stairs",
+    "treevamped:beech_stairs",
+    "treevamped:mushroom_stairs",
+    "treevamped:mushroom_mosaic_stairs"
+  ]
+}

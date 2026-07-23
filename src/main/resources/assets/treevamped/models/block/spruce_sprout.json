@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:block/cross",
+    "textures": {
+        "cross": "treevamped:block/spruce_sprout"
+    }
+}

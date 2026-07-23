@@ -1,5 +1,12 @@
 {
+  "replace": false,
   "values": [
-    "minecraft:snow"
+    "minecraft:snow",
+    "minecraft:cave_vines",
+    "minecraft:cave_vines_plant",
+    "minecraft:small_dripleaf",
+    "minecraft:big_dripleaf",
+    "minecraft:big_dripleaf_stem",
+    "minecraft:moss_carpet"
   ]
 }

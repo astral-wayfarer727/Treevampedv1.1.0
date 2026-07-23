@@ -1,0 +1,10 @@
+{
+  "canopy": {
+    "sounds": [
+      {
+        "name": "treevamped:canopy",
+        "stream": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "asset_id": "treevamped:flower_forest",
+  "author": {
+    "color": "gray",
+    "translate": "painting.treevamped.flower_forest.author"
+  },
+  "title": {
+    "color": "yellow",
+    "translate": "painting.treevamped.flower_forest.title"
+  },
+  "height": 4,
+  "width": 3
+}

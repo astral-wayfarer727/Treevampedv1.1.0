@@ -6,7 +6,7 @@
       "predicate": {
         "type": "minecraft:would_survive",
         "state": {
-          "Name": "minecraft:birch_sapling",
+          "Name": "treevamped:open_birch_sapling",
           "Properties": {
             "stage": "0"
           }

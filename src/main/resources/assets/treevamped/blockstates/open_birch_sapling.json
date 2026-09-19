@@ -1,0 +1,14 @@
+{
+  "variants": {
+    "stage=0": [
+      {
+        "model": "treevamped:block/open_birch_sprout"
+      }
+    ],
+    "stage=1": [
+      {
+        "model": "treevamped:block/open_birch_sapling"
+      }
+    ]
+  }
+}

@@ -62,5 +62,13 @@ public class TreevampedLootTablesProvider extends FabricBlockLootTableProvider
         addDrop(ModBlocks.MUSHROOM_TRAPDOOR);
         addDrop(ModBlocks.MUSHROOM_PRESSURE_PLATE);
         addDrop(ModBlocks.MUSHROOM_BUTTON);
+
+        //Wood Extra
+        addDrop(ModBlocks.COPPER_BEECH_SAPLING);
+        addDrop(ModBlocks.POTTED_COPPER_BEECH_SAPLING, pottedPlantDrops(ModBlocks.COPPER_BEECH_SAPLING));
+        addDrop(ModBlocks.OPEN_BIRCH_SAPLING);
+        addDrop(ModBlocks.POTTED_OPEN_BIRCH_SAPLING, pottedPlantDrops(ModBlocks.OPEN_BIRCH_SAPLING));
+        addDrop(ModBlocks.COLUMNAR_OAK_SAPLING);
+        addDrop(ModBlocks.POTTED_COLUMNAR_OAK_SAPLING, pottedPlantDrops(ModBlocks.COLUMNAR_OAK_SAPLING));
     }
 }

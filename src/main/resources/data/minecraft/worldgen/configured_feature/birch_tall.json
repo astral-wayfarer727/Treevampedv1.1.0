@@ -13,7 +13,7 @@
       },
       {
         "chance": 0.2,
-        "feature": "treevamped:super_beech_checked"
+        "feature": "treevamped:super_copper_beech_checked"
       },
       {
         "chance": 0.075,
@@ -21,7 +21,7 @@
       },
       {
         "chance": 0.075,
-        "feature": "treevamped:beech_checked"
+        "feature": "treevamped:copper_beech_checked"
       },
       {
         "chance": 0.0125,

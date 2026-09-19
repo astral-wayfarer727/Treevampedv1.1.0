@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "treevamped:item/open_birch_tree_seed"
+  }
+}

@@ -1,7 +1,8 @@
 {
   "replace": false,
   "block.minecraft.oak_sapling": "Oak Tree Seed",
-  "block.minecraft.birch_sapling": "Birch Tree Seed",
+  "block.minecraft.birch_sapling": "Silver Birch Tree Seed",
+  "block.minecraft.birch_leaves": "Silver Birch Leaves",
   "block.minecraft.spruce_sapling": "Spruce Tree Seed",
   "block.minecraft.jungle_sapling": "Jungle Tree Seed",
   "block.minecraft.acacia_sapling": "Acacia Tree Seed",

@@ -9,6 +9,10 @@
       },
       {
         "chance": 0.2,
+        "feature": "treevamped:round_birch_checked"
+      },
+      {
+        "chance": 0.075,
         "feature": "treevamped:open_birch_checked"
       },
       {

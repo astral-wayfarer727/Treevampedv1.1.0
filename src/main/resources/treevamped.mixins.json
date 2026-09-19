@@ -3,7 +3,7 @@
 	"package": "astro.treevamped.mixin",
 	"compatibilityLevel": "JAVA_21",
 	"mixins": [
-		"ExampleMixin"
+		"SaplingMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

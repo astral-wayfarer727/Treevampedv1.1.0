@@ -111,7 +111,7 @@ public class ModBlocks {
 
 
     public static Block BEECH_LEAVES = register("beech_leaves",
-            settings -> new UntintedParticleLeavesBlock(0.01F, TintedParticleEffect.create(ParticleTypes.TINTED_LEAVES, 15708717), settings),
+            settings -> new UntintedParticleLeavesBlock(0.01F, TintedParticleEffect.create(ParticleTypes.TINTED_LEAVES, 16244050), settings),
             AbstractBlock.Settings.create().ticksRandomly().mapColor(MapColor.GOLD).strength(1.0F).sounds(BlockSoundGroup.GRASS).nonOpaque());
 
     public static Block BEECH_SAPLING = register("beech_sapling",
@@ -154,6 +154,28 @@ public class ModBlocks {
 
 
     //Misc
+    public static Block COLUMNAR_OAK_LEAVES = register("columnar_oak_leaves",
+            settings -> new UntintedParticleLeavesBlock(0.01F, TintedParticleEffect.create(ParticleTypes.TINTED_LEAVES, 6800482), settings),
+            AbstractBlock.Settings.create().ticksRandomly().mapColor(MapColor.GOLD).strength(1.0F).sounds(BlockSoundGroup.GRASS).nonOpaque());
+    public static Block COLUMNAR_OAK_SAPLING = register("columnar_oak_sapling",
+            settings -> new SaplingBlock(TreevampedSaplingGenerators.COLUMNAR_OAK, settings),
+            AbstractBlock.Settings.create().mapColor(MapColor.PALE_YELLOW).noCollision().ticksRandomly().breakInstantly().sounds(BlockSoundGroup.GRASS).pistonBehavior(PistonBehavior.DESTROY));
+    public static Block POTTED_COLUMNAR_OAK_SAPLING = register("potted_columnar_oak_sapling", settings -> new FlowerPotBlock(COLUMNAR_OAK_SAPLING, settings), createFlowerPotSettings());
+
+    public static Block OPEN_BIRCH_LEAVES = register("open_birch_leaves",
+            settings -> new TintedParticleLeavesBlock(0.01F, settings), createLeavesSettings(BlockSoundGroup.GRASS));
+    public static Block OPEN_BIRCH_SAPLING = register("open_birch_sapling",
+            settings -> new SaplingBlock(TreevampedSaplingGenerators.OPEN_BIRCH, settings),
+            AbstractBlock.Settings.create().mapColor(MapColor.DARK_GREEN).noCollision().ticksRandomly().breakInstantly().sounds(BlockSoundGroup.GRASS).pistonBehavior(PistonBehavior.DESTROY));
+    public static Block POTTED_OPEN_BIRCH_SAPLING = register("potted_open_birch_sapling", settings -> new FlowerPotBlock(OPEN_BIRCH_SAPLING, settings), createFlowerPotSettings());
+
+    public static Block COPPER_BEECH_LEAVES = register("copper_beech_leaves",
+            settings -> new UntintedParticleLeavesBlock(0.01F, TintedParticleEffect.create(ParticleTypes.TINTED_LEAVES, 16228143), settings), createLeavesSettings(BlockSoundGroup.GRASS));
+    public static Block COPPER_BEECH_SAPLING = register("copper_beech_sapling",
+            settings -> new SaplingBlock(TreevampedSaplingGenerators.COPPER_BEECH, settings),
+            AbstractBlock.Settings.create().mapColor(MapColor.ORANGE).noCollision().ticksRandomly().breakInstantly().sounds(BlockSoundGroup.GRASS).pistonBehavior(PistonBehavior.DESTROY));
+    public static Block POTTED_COPPER_BEECH_SAPLING = register("potted_copper_beech_sapling", settings -> new FlowerPotBlock(COPPER_BEECH_SAPLING, settings), createFlowerPotSettings());
+
     public static Block FLOWERING_OAK_LEAVES = register("flowering_oak_leaves",
             settings -> new TintedParticleLeavesBlock(0.01F, settings), createLeavesSettings(BlockSoundGroup.GRASS));
 
@@ -211,9 +233,15 @@ public class ModBlocks {
 
             entries.addAfter(ModBlocks.MAPLE_LOG, ModBlocks.BEECH_LOG);
             entries.addAfter(ModBlocks.DARK_MAPLE_LEAVES, ModBlocks.BEECH_LEAVES);
+            entries.addAfter(ModBlocks.BEECH_LEAVES, ModBlocks.COPPER_BEECH_LEAVES);
             entries.addAfter(ModBlocks.MAPLE_SAPLING, ModBlocks.BEECH_SAPLING);
+            entries.addAfter(ModBlocks.BEECH_SAPLING, ModBlocks.COPPER_BEECH_SAPLING);
 
+            entries.addAfter(Blocks.OAK_SAPLING, ModBlocks.COLUMNAR_OAK_SAPLING);
+            entries.addAfter(Blocks.BIRCH_SAPLING, ModBlocks.OPEN_BIRCH_SAPLING);
             entries.addAfter(Blocks.OAK_LEAVES, ModBlocks.FLOWERING_OAK_LEAVES);
+            entries.addAfter(ModBlocks.FLOWERING_OAK_LEAVES, ModBlocks.COLUMNAR_OAK_LEAVES);
+            entries.addAfter(Blocks.BIRCH_LEAVES, ModBlocks.OPEN_BIRCH_LEAVES);
         });
     }
 }

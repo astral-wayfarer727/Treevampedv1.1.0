@@ -31,6 +31,19 @@ public class TreevampedCFeatures {
     public static final RegistryKey<ConfiguredFeature<?, ?>> BEECH_KEY = registerKey("beech");
     public static final RegistryKey<ConfiguredFeature<?, ?>> SUPER_BEECH_KEY = registerKey("super_beech");
 
+    public static final RegistryKey<ConfiguredFeature<?, ?>> COLUMNAR_OAK = registerKey("columnar_oak");
+    public static final RegistryKey<ConfiguredFeature<?, ?>> BEACH_JUNGLE = registerKey("small_beach_jungle");
+    public static final RegistryKey<ConfiguredFeature<?, ?>> FLOWER_OAK = registerKey("flower_oak_bees_0002_leaf_litter");
+    public static final RegistryKey<ConfiguredFeature<?, ?>> MANGROVE_JUNGLE_TREE = registerKey("mangrove_jungle_tree");
+    public static final RegistryKey<ConfiguredFeature<?, ?>> OPEN_BEECH = registerKey("open_beech");
+    public static final RegistryKey<ConfiguredFeature<?, ?>> OPEN_BIRCH = registerKey("open_birch");
+    public static final RegistryKey<ConfiguredFeature<?, ?>> ROUND_BIRCH = registerKey("round_birch");
+    public static final RegistryKey<ConfiguredFeature<?, ?>> ROUND_BEECH = registerKey("round_beech");
+    public static final RegistryKey<ConfiguredFeature<?, ?>> SAVANNA_OAK = registerKey("savanna_oak");
+    public static final RegistryKey<ConfiguredFeature<?, ?>> SMALL_DARK_OAK = registerKey("small_dark_oak");
+    public static final RegistryKey<ConfiguredFeature<?, ?>> SMALL_PALE_OAK = registerKey("small_pale_oak");
+    public static final RegistryKey<ConfiguredFeature<?, ?>> WEAK_OAK = registerKey("weak_oak");
+
     public static void bootstrap(Registerable<ConfiguredFeature<?, ?>> context) {
         //Regular Maple Tree Configured Feature
         register(context, MAPLE_KEY, Feature.TREE, new TreeFeatureConfig.Builder(

@@ -2,6 +2,9 @@
   "replace": false,
   "values": [
     "treevamped:maple_sapling",
-    "treevamped:beech_sapling"
+    "treevamped:beech_sapling",
+    "treevamped:columnar_oak_sapling",
+    "treevamped:open_birch_sapling",
+    "treevamped:copper_beech_sapling"
   ]
 }

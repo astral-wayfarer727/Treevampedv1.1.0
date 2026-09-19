@@ -1,0 +1,14 @@
+{
+  "variants": {
+    "stage=0": [
+      {
+        "model": "treevamped:block/copper_beech_sprout"
+      }
+    ],
+    "stage=1": [
+      {
+        "model": "treevamped:block/copper_beech_sapling"
+      }
+    ]
+  }
+}

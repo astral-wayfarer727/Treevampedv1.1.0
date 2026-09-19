@@ -47,6 +47,7 @@ public class Treevamped implements ModInitializer {
 		FlammableBlockRegistry.getDefaultInstance().add(ModBlocks.MAPLE_FENCE_GATE, 5, 20);
 
 		FlammableBlockRegistry.getDefaultInstance().add(ModBlocks.MAPLE_LEAVES, 30, 60);
+		FlammableBlockRegistry.getDefaultInstance().add(ModBlocks.DARK_MAPLE_LEAVES, 30, 60);
 
 		FlammableBlockRegistry.getDefaultInstance().add(ModBlocks.BEECH_LOG, 5, 5);
 		FlammableBlockRegistry.getDefaultInstance().add(ModBlocks.BEECH_WOOD, 5, 5);
@@ -62,6 +63,9 @@ public class Treevamped implements ModInitializer {
 		FlammableBlockRegistry.getDefaultInstance().add(ModBlocks.BEECH_LEAVES, 30, 60);
 
 		FlammableBlockRegistry.getDefaultInstance().add(ModBlocks.FLOWERING_OAK_LEAVES, 30, 60);
+		FlammableBlockRegistry.getDefaultInstance().add(ModBlocks.COLUMNAR_OAK_LEAVES, 30, 60);
+		FlammableBlockRegistry.getDefaultInstance().add(ModBlocks.OPEN_BIRCH_LEAVES, 30, 60);
+		FlammableBlockRegistry.getDefaultInstance().add(ModBlocks.COPPER_BEECH_LEAVES, 30, 60);
 
 		FlammableBlockRegistry.getDefaultInstance().add(ModBlocks.MUSHROOM_PLANKS, 5, 20);
 		FlammableBlockRegistry.getDefaultInstance().add(ModBlocks.MUSHROOM_MOSAIC, 5, 20);

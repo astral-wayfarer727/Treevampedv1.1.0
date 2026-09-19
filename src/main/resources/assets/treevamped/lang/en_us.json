@@ -45,6 +45,12 @@
   "block.treevamped.mushroom_pressure_plate": "Mushroom Pressure Plate",
   "block.treevamped.mushroom_button": "Mushroom Button",
 
+  "block.treevamped.copper_beech_leaves": "Copper Beech Leaves",
+  "block.treevamped.copper_beech_sapling": "Copper Beech Tree Seed",
+  "block.treevamped.open_birch_leaves": "Birch Leaves",
+  "block.treevamped.open_birch_sapling": "Birch Tree Seed",
+  "block.treevamped.columnar_oak_leaves": "Boreal Oak Leaves",
+  "block.treevamped.columnar_oak_sapling": "Boreal Oak Tree Seed",
   "block.treevamped.flowering_oak_leaves": "Flowering Oak Leaves",
   "item.treevamped.music_disc_canopy": "Music Disc",
   "item.treevamped.music_disc_canopy.desc": "Treevamped - Canopy",

@@ -60,6 +60,11 @@ public class TreevampedModelProvider extends FabricModelProvider {
         mushroomMosaicPool.slab(ModBlocks.MUSHROOM_MOSAIC_SLAB);
         blockStateModelGenerator.registerDoor(ModBlocks.MUSHROOM_DOOR);
         blockStateModelGenerator.registerOrientableTrapdoor(ModBlocks.MUSHROOM_TRAPDOOR);
+
+        //Wood Extra
+        blockStateModelGenerator.registerSingleton(ModBlocks.COLUMNAR_OAK_LEAVES, TexturedModel.LEAVES);
+        blockStateModelGenerator.registerTintedBlockAndItem(ModBlocks.OPEN_BIRCH_LEAVES, TexturedModel.LEAVES, -12012264);
+        blockStateModelGenerator.registerSingleton(ModBlocks.COPPER_BEECH_LEAVES, TexturedModel.LEAVES);
     }
 
     @Override

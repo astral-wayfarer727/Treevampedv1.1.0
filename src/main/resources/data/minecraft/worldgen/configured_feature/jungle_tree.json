@@ -28,7 +28,7 @@
           }
         },
         "directions": [
-          "up"
+          "down"
         ],
         "exclusion_radius_xz": 0,
         "exclusion_radius_y": 0,
@@ -44,7 +44,7 @@
     },
     "foliage_placer": {
       "type": "minecraft:acacia_foliage_placer",
-      "offset": 0,
+      "offset": 1,
       "radius": 3
     },
     "foliage_provider": {
